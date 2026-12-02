@@ -4,7 +4,7 @@
   "description": "Projeto simples para aulas de CI-CD",
   "main": "index.js",
   "scripts": {
-    "test": "npx cypress run --browser chrome"
+    "test": "npx cypress run --browser electron"
   },
   "repository": {
     "type": "git",
@@ -18,7 +18,7 @@
     "url": "https://github.com/EBAC-QE/ci-cd-teste-exemplo/issues"
   },
   "homepage": "https://github.com/EBAC-QE/ci-cd-teste-exemplo#readme",
-  "dependencies": {
-    "cypress": "^14.5.4"
+  "devDependencies": {
+    "cypress": "^16.5.0"
   }
 }
