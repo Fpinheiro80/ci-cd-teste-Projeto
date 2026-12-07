@@ -6,7 +6,7 @@
   "scripts": {
     "test": "npx cypress run --browser chrome",
     "report": "npx allure serve allure-results",
-     "report:generate": "npx allure generate allure-results --output allure-report"
+    "report:generate": "npx allure generate allure-results --output allure-report"
   },
   "repository": {
     "type": "git",
@@ -23,5 +23,8 @@
   "devDependencies": {
     "allure-cypress": "^3.16.0",
     "cypress": "^16.5.0"
+  },
+  "dependencies": {
+    "allure-commandline": "^2.46.2"
   }
 }
