@@ -9,8 +9,20 @@ pipeline{
         }
 
         stage('Execução dos testes') {
-            steps{
-                bat "npm test"
+            parallel{
+                stage('Testes no chrome'){
+                    steps{
+                        bat "npm run test-chrome "
+                    }
+                }
+
+                stage('Testes no Electron'){
+                    steps{
+                        bat "npx cypress run --browser electron "
+                    }
+                }
+
+
             }
         }
     }
