@@ -10,17 +10,24 @@ pipeline{
 
         stage('Execução dos testes') {
             parallel{
-                stage('Testes no chrome'){
+                stage('Testes da suite 1'){
                     steps{
-                        bat "npm run test-chrome "
+                        bat "npm run teste-suite-1 "
                     }
                 }
 
-                stage('Testes no Electron'){
+                stage('Testes da suite 2'){
                     steps{
-                        bat "npx cypress run --browser electron "
+                        bat "npm run teste-suite-2 "
                     }
                 }
+
+                 stage('Testes da suite 3'){
+                    steps{
+                        bat "npm run teste-suite-3 "
+                    }
+                }
+
 
 
             }
